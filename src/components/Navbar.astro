@@ -35,6 +35,7 @@ let links: NavBarLink[] = navBarConfig.links.map(
             {links.map((l) => {
                 return <a aria-label={l.name} href={l.external ? l.url : url(l.url)} target={l.external ? "_blank" : null}
                           class="btn-plain scale-animation rounded-lg h-11 font-bold px-5 active:scale-95"
+                          {...(l.url === "/training/" ? { "data-no-swup": "" } : {})}
                 >
                     <div class="flex items-center">
                         {l.name}
