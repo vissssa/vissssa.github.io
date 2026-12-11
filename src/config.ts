@@ -44,6 +44,7 @@ export const navBarConfig: NavBarConfig = {
 		LinkPreset.Home,
 		{ name: "周刊", url: "/weekly/" },
 		{ name: "AI Agent", url: "/ai-agent/" },
+		{ name: "训练", url: "/training/" },
 		LinkPreset.Archive,
 		LinkPreset.About,
 		{

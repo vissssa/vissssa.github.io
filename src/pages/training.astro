@@ -1,0 +1,35 @@
+---
+import MainGridLayout from "../layouts/MainGridLayout.astro";
+import reportHtml from "../data/training-report.html?raw";
+
+const headings = [
+	{ depth: 2, slug: "p-overview", text: "总览" },
+	{ depth: 2, slug: "p-chest", text: "胸部" },
+	{ depth: 2, slug: "p-legs", text: "下肢" },
+	{ depth: 2, slug: "p-back", text: "背部" },
+	{ depth: 2, slug: "p-shoulders", text: "肩部" },
+	{ depth: 2, slug: "p-arms", text: "手臂" },
+	{ depth: 2, slug: "diagnose", text: "停滞诊断" },
+	{ depth: 2, slug: "advice", text: "进步建议" },
+];
+---
+
+<MainGridLayout
+	title="训练数据"
+	description="训记训练数据复盘：按部位看最大做组重量、停滞诊断与进步建议"
+	headings={headings}
+>
+	<script
+		is:inline
+		slot="head"
+		src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+
+	<div class="flex w-full rounded-[var(--radius-large)] overflow-hidden relative mb-4">
+		<div
+			id="post-container"
+			class="card-base z-10 px-6 md:px-9 pt-6 pb-4 relative w-full rounded-[var(--radius-large)]"
+		>
+			<Fragment set:html={reportHtml} />
+		</div>
+	</div>
+</MainGridLayout>
