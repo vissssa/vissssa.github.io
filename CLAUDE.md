@@ -45,6 +45,14 @@ draft: false
 
 周刊固定五个栏目标题，按顺序：`## 🎞️ 生活`、`## 💭 片段`、`## 📰 周刊摘录`、`## 📚 文章`、`## 📜 周刊历史上的本周`。栏目没内容也保留标题，不要删。
 
+## 周刊图片
+
+周刊里的所有图片必须先用全局 `see` skill（S.EE）上传，再用返回的 URL 写 Markdown 图片链接 `![alt](url)`；不要用 `public/assets/img/` 或其它图床。
+
+```bash
+see file upload ./image.png --domain sm.ms --json   # 取返回的 url
+```
+
 ## 新增 HTML 文件
 
 不要把整份 HTML 原样放进 `public/` 或文章里。必须转换成 Fuwari 原生 Markdown，嵌入文章正文，样式交给主题：
