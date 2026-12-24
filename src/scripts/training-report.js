@@ -8,6 +8,14 @@ function readData(){
   try { return JSON.parse(el.textContent); } catch(e){ return null; }
 }
 
+function focusMovements(p){
+  if(Array.isArray(p.focus) && p.focus.length){
+    const picked = p.focus.map(name => p.movements.find(mv => mv.name === name)).filter(Boolean);
+    if(picked.length) return picked;
+  }
+  return p.movements.slice(0,4);
+}
+
 function loadEcharts(){
   if(window.echarts) return Promise.resolve(window.echarts);
   if(window.__xjEchartsPromise) return window.__xjEchartsPromise;
@@ -65,12 +73,15 @@ export function bootReport(){
     const partsBox = $('xj-parts');
     if(partsBox){
       partsBox.innerHTML = DATA.parts.map(p => {
-        const minis = p.movements.slice(0,4).map(mv =>
+        const focus = focusMovements(p);
+        const focusNames = new Set(focus.map(mv => mv.name));
+        const minis = focus.map(mv =>
           '<div class="mini"><div class="t"><span>' + mv.name + '</span><b>' + mv.maxW + 'kg×' + mv.maxR + '</b></div>'
           + '<div class="c" data-mini="' + p.id + ':' + mv.name + '"></div></div>').join('');
         const rows = p.movements.map(mv => {
           const cls = mv.stale >= 8 ? 'r' : mv.stale >= 4 ? 'a' : 'g';
-          return '<tr><td><b>' + mv.name + '</b></td><td>' + mv.group + '</td><td>' + mv.days + '</td><td>' + mv.sets + '</td>'
+          const focusTag = focusNames.has(mv.name) ? ' <span class="tag f">重点</span>' : '';
+          return '<tr><td><b>' + mv.name + '</b>' + focusTag + '</td><td>' + mv.group + '</td><td>' + mv.days + '</td><td>' + mv.sets + '</td>'
             + '<td>' + mv.ton + '</td><td>' + mv.maxW + '×' + mv.maxR + '</td><td>' + mv.bestDate + '</td>'
             + '<td><span class="tag ' + cls + '">' + mv.stale + '月</span></td>'
             + '<td>' + (mv.paused ? '<span class="tag r">停练 ' + mv.lastStale + ' 月</span>' : mv.lastDate) + '</td>'
@@ -78,6 +89,8 @@ export function bootReport(){
         }).join('');
         return '<section><h2 id="p-' + p.id + '">' + p.title + '<span class="cnt">' + p.movements.length + ' 个动作 · ' + p.days + ' 天</span></h2>'
           + '<p class="sub">' + p.sub + '</p>'
+          + '<div class="focus-row"><span class="focus-k">重点关注</span>' + focus.map(mv =>
+            '<span class="focus-chip"><b>' + mv.name + '</b><span>' + mv.maxW + 'kg×' + mv.maxR + '</span></span>').join('') + '</div>'
           + '<div class="mini-grid">' + minis + '</div>'
           + '<div class="tw"><table><thead><tr><th>动作</th><th>分组</th><th>天</th><th>组</th><th>吨</th><th>最大做组</th>'
           + '<th>达成日</th><th>停滞</th><th>最近</th><th>6–8次</th><th>休息</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
@@ -101,6 +114,7 @@ export function bootReport(){
     const foot = $('xj-foot');
     if(foot) foot.textContent = '口径：只统计已完成且重量>0 的组；「最大做组重量」= 该月完成组里最重的一次；'
       + '筛选口径：只保留近 ' + m.recentMonths + ' 个月（' + m.cutoff + ' 之后）至少练过 ' + m.windowDays + ' 天的动作，其余 ' + m.dropped + ' 个已剔除。'
+      + '各部位「重点关注」优先展示常做的复合动作及高频辅助动作，其余动作仍保留在完整表格中。'
       + '数据来自训记 Open API，更新至 ' + m.end + '。';
   }
 
@@ -136,7 +150,7 @@ export function bootReport(){
           lineStyle:{width:2, color:'#f59e0b'}, itemStyle:{color:'#f59e0b'}}] });
 
     DATA.parts.forEach(p => {
-      p.movements.slice(0,4).forEach(mv => {
+      focusMovements(p).forEach(mv => {
         const el = document.querySelector('[data-mini="' + p.id + ':' + mv.name + '"]');
         if(!el) return;
         mk(el, { backgroundColor:'transparent', animationDuration:380,
