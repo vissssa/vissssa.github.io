@@ -53,6 +53,10 @@ draft: false
 see file upload ./image.png --domain sm.ms --json   # 取返回的 url
 ```
 
+## 周刊链接
+
+周刊里的链接一律用 HTTPS，不能出现 `http://`（图片链接也一样）。遇到 `http://` 先尝试改成 `https://`，并实际验证能正常访问；HTTPS 打不开就换可靠的 HTTPS 来源或去掉该链接，不要把 http 写进去。
+
 ## 新增 HTML 文件
 
 不要把整份 HTML 原样放进 `public/` 或文章里。必须转换成 Fuwari 原生 Markdown，嵌入文章正文，样式交给主题：
