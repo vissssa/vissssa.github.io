@@ -39,8 +39,10 @@ export function bootReport(){
   root.dataset.ready = '1';
   const $ = id => document.getElementById(id);
   const PAL = ['#2563eb','#16a34a','#d97706','#7c3aed','#e11d48','#0891b2','#db2777','#65a30d','#c2410c','#4f46e5'];
+  const PAL_DARK = ['#60a5fa','#4ade80','#fbbf24','#a78bfa','#fb7185','#22d3ee','#f472b6','#a3e635','#fb923c','#818cf8'];
   const charts = liveCharts;
   const dark = () => document.documentElement.classList.contains('dark');
+  const palette = () => dark() ? PAL_DARK : PAL;
   const TH = () => dark()
     ? {axis:'#94a3b8', split:'rgba(148,163,184,.18)', tipBg:'#1f2937', tipTx:'#e5e7eb', tipBorder:'rgba(148,163,184,.32)'}
     : {axis:'#94a3b8', split:'rgba(15,23,42,.08)', tipBg:'#ffffff', tipTx:'#0f172a', tipBorder:'rgba(15,23,42,.12)'};
@@ -159,8 +161,8 @@ export function bootReport(){
           xAxis:{type:'category', data:DATA.months, axisLabel:{show:false}, axisLine:{lineStyle:{color:t.split}}},
           yAxis:{type:'value', axisLabel:{color:t.axis, fontSize:8}, splitLine:{lineStyle:{color:t.split}}},
           series:[{type:'line', data:mv.raw, connectNulls:true, smooth:true, symbolSize:2.5,
-            lineStyle:{width:1.6, color:PAL[mv.colorIdx % PAL.length]},
-            itemStyle:{color:PAL[mv.colorIdx % PAL.length]},
+            lineStyle:{width:1.6, color:palette()[mv.colorIdx % PAL.length]},
+            itemStyle:{color:palette()[mv.colorIdx % PAL.length]},
             areaStyle:{color:new echarts.graphic.LinearGradient(0,0,0,1,
               [{offset:0,color:'rgba(37,99,235,.16)'},{offset:1,color:'rgba(37,99,235,0)'}])},
             markPoint:{symbolSize:26, label:{fontSize:8, color:'#fff'}, data:[{type:'max'}]}}] });
