@@ -1,6 +1,9 @@
 ---
 import MainGridLayout from "../layouts/MainGridLayout.astro";
 import reportHtml from "../data/training-report.html?raw";
+import reportData from "../data/training-report.json";
+
+const reportJson = JSON.stringify(reportData).replace(/</g, "\\u003c");
 
 const headings = [
 	{ depth: 2, slug: "p-overview", text: "总览" },
@@ -30,6 +33,7 @@ const headings = [
 			class="card-base z-10 px-6 md:px-9 pt-6 pb-4 relative w-full rounded-[var(--radius-large)]"
 		>
 			<Fragment set:html={reportHtml} />
+			<script is:inline type="application/json" id="xj-data" set:html={reportJson}></script>
 		</div>
 	</div>
 </MainGridLayout>
