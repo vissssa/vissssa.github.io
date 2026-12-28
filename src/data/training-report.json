@@ -1,14 +1,14 @@
 {
   "meta": {
     "start": "2023-12-31",
-    "end": "2026-12-26",
-    "days": 924,
-    "trains": 2670,
-    "sets": 12507,
-    "ton": 4543.7,
+    "end": "2026-12-28",
+    "days": 925,
+    "trains": 2671,
+    "sets": 12530,
+    "ton": 4552.2,
     "movs": 32,
     "recentMonths": 3,
-    "cutoff": "2026-09-26",
+    "cutoff": "2026-09-28",
     "windowDays": 2,
     "dropped": 64,
     "droppedTop": [
@@ -96,7 +96,7 @@
     241.3,
     184.0,
     200.0,
-    183.1
+    191.6
   ],
   "monthlySess": [
     0,
@@ -135,7 +135,7 @@
     143,
     107,
     118,
-    105
+    111
   ],
   "parts": [
     {
@@ -147,7 +147,7 @@
         "上斜哑铃卧推",
         "绳索夹胸"
       ],
-      "days": 15,
+      "days": 14,
       "movements": [
         {
           "name": "杠铃卧推",
@@ -161,8 +161,8 @@
           "lastDate": "2026-12-25",
           "stale": 0,
           "lastStale": 0,
-          "winDays": 15,
-          "winSets": 88,
+          "winDays": 14,
+          "winSets": 83,
           "winMax": 85,
           "winMaxR": 3,
           "mid": 53,
@@ -221,8 +221,8 @@
           "lastDate": "2026-12-25",
           "stale": 11,
           "lastStale": 0,
-          "winDays": 15,
-          "winSets": 76,
+          "winDays": 14,
+          "winSets": 70,
           "winMax": 25,
           "winMaxR": 12,
           "mid": 0,
@@ -281,8 +281,8 @@
           "lastDate": "2026-12-25",
           "stale": 9,
           "lastStale": 0,
-          "winDays": 15,
-          "winSets": 60,
+          "winDays": 14,
+          "winSets": 56,
           "winMax": 30,
           "winMaxR": 12,
           "mid": 0,
@@ -390,7 +390,7 @@
           "part": "胸部"
         }
       ],
-      "insight": "近 3 个月练了 4 个动作、15 天。重点动作中历史最大做组重量最高的是 <b>杠铃卧推</b>（85kg×3，2026-12-09）；停滞最久的是 <b>上斜哑铃卧推</b>（12 个月）。",
+      "insight": "近 3 个月练了 4 个动作、14 天。重点动作中历史最大做组重量最高的是 <b>杠铃卧推</b>（85kg×3，2026-12-09）；停滞最久的是 <b>上斜哑铃卧推</b>（12 个月）。",
       "advice": [
         "<b>上斜哑铃卧推</b> 已 12 个月没破最高重量，先用 3 周强度块（3–5 次、30kg 上加 2.5–5kg）。",
         "近 3 个月重点动作实际最高：杠铃卧推 85kg×3、绳索夹胸 25kg×12、上斜哑铃卧推 22kg×12。"
@@ -412,20 +412,20 @@
         {
           "name": "哑铃保加利亚蹲",
           "group": "深蹲/蹲类",
-          "days": 66,
-          "sets": 265,
-          "ton": 40.6,
+          "days": 67,
+          "sets": 268,
+          "ton": 41.0,
           "maxW": 22,
           "maxR": 5,
           "bestDate": "2025-07-23",
-          "lastDate": "2026-12-23",
+          "lastDate": "2026-12-28",
           "stale": 17,
           "lastStale": 0,
           "winDays": 15,
-          "winSets": 59,
-          "winMax": 15,
+          "winSets": 58,
+          "winMax": 12,
           "winMaxR": 12,
-          "mid": 2,
+          "mid": 1,
           "rest": 120,
           "raw": [
             null,
@@ -472,17 +472,17 @@
         {
           "name": "哑铃硬拉",
           "group": "髋铰链",
-          "days": 32,
-          "sets": 125,
-          "ton": 34.6,
+          "days": 33,
+          "sets": 128,
+          "ton": 35.6,
           "maxW": 30,
           "maxR": 10,
           "bestDate": "2026-12-23",
-          "lastDate": "2026-12-23",
+          "lastDate": "2026-12-28",
           "stale": 0,
           "lastStale": 0,
           "winDays": 15,
-          "winSets": 59,
+          "winSets": 58,
           "winMax": 30,
           "winMaxR": 10,
           "mid": 0,
@@ -532,17 +532,17 @@
         {
           "name": "坐姿腿屈伸",
           "group": "股四/腘绳/小腿",
-          "days": 68,
-          "sets": 260,
-          "ton": 136.6,
+          "days": 69,
+          "sets": 263,
+          "ton": 138.6,
           "maxW": 60,
           "maxR": 12,
           "bestDate": "2025-08-06",
-          "lastDate": "2026-12-23",
+          "lastDate": "2026-12-28",
           "stale": 16,
           "lastStale": 0,
           "winDays": 15,
-          "winSets": 51,
+          "winSets": 50,
           "winMax": 55,
           "winMaxR": 12,
           "mid": 0,
@@ -592,17 +592,17 @@
         {
           "name": "单边腿弯举（器械）",
           "group": "股四/腘绳/小腿",
-          "days": 32,
-          "sets": 114,
-          "ton": 21.1,
+          "days": 33,
+          "sets": 117,
+          "ton": 21.8,
           "maxW": 20,
           "maxR": 12,
           "bestDate": "2026-10-24",
-          "lastDate": "2026-12-23",
+          "lastDate": "2026-12-28",
           "stale": 2,
           "lastStale": 0,
           "winDays": 15,
-          "winSets": 50,
+          "winSets": 49,
           "winMax": 20,
           "winMaxR": 12,
           "mid": 0,
@@ -652,13 +652,13 @@
         {
           "name": "史密斯机提踵",
           "group": "股四/腘绳/小腿",
-          "days": 25,
-          "sets": 78,
-          "ton": 28.8,
+          "days": 26,
+          "sets": 81,
+          "ton": 30.1,
           "maxW": 30,
           "maxR": 15,
           "bestDate": "2026-09-16",
-          "lastDate": "2026-12-23",
+          "lastDate": "2026-12-28",
           "stale": 3,
           "lastStale": 0,
           "winDays": 14,
@@ -710,6 +710,66 @@
           "part": "下肢"
         },
         {
+          "name": "杠铃深蹲",
+          "group": "深蹲/蹲类",
+          "days": 19,
+          "sets": 92,
+          "ton": 51.4,
+          "maxW": 130,
+          "maxR": 2,
+          "bestDate": "2026-12-12",
+          "lastDate": "2026-12-28",
+          "stale": 0,
+          "lastStale": 0,
+          "winDays": 6,
+          "winSets": 37,
+          "winMax": 130,
+          "winMaxR": 2,
+          "mid": 87,
+          "rest": 90,
+          "raw": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            90.0,
+            100.0,
+            90.0,
+            100.0,
+            100.0,
+            100.0,
+            100.0,
+            90.0,
+            130.0
+          ],
+          "colorIdx": 5,
+          "part": "下肢"
+        },
+        {
           "name": "杠铃臀冲",
           "group": "臀部",
           "days": 13,
@@ -721,8 +781,8 @@
           "lastDate": "2026-12-23",
           "stale": 0,
           "lastStale": 0,
-          "winDays": 6,
-          "winSets": 24,
+          "winDays": 5,
+          "winSets": 20,
           "winMax": 95,
           "winMaxR": 10,
           "mid": 2,
@@ -765,66 +825,6 @@
             70.0,
             70.0,
             95.0
-          ],
-          "colorIdx": 5,
-          "part": "下肢"
-        },
-        {
-          "name": "杠铃深蹲",
-          "group": "深蹲/蹲类",
-          "days": 18,
-          "sets": 84,
-          "ton": 48.5,
-          "maxW": 130,
-          "maxR": 2,
-          "bestDate": "2026-12-12",
-          "lastDate": "2026-12-12",
-          "stale": 0,
-          "lastStale": 0,
-          "winDays": 5,
-          "winSets": 29,
-          "winMax": 130,
-          "winMaxR": 2,
-          "mid": 93,
-          "rest": 90,
-          "raw": [
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            null,
-            90.0,
-            100.0,
-            90.0,
-            100.0,
-            100.0,
-            100.0,
-            100.0,
-            90.0,
-            130.0
           ],
           "colorIdx": 6,
           "part": "下肢"
@@ -893,7 +893,7 @@
       "insight": "近 3 个月练了 8 个动作、15 天。重点动作中历史最大做组重量最高的是 <b>硬拉</b>（135kg×1，2026-12-18）；停滞最久的是 <b>哑铃保加利亚蹲</b>（17 个月）。",
       "advice": [
         "<b>哑铃保加利亚蹲</b> 已 17 个月没破最高重量，先用 3 周强度块（3–5 次、22kg 上加 2.5–5kg）。",
-        "近 3 个月重点动作实际最高：硬拉 135kg×1、杠铃深蹲 130kg×2、杠铃臀冲 95kg×10、哑铃硬拉 30kg×10、哑铃保加利亚蹲 15kg×12。"
+        "近 3 个月重点动作实际最高：硬拉 135kg×1、杠铃深蹲 130kg×2、杠铃臀冲 95kg×10、哑铃硬拉 30kg×10、哑铃保加利亚蹲 12kg×12。"
       ]
     },
     {
@@ -1723,7 +1723,7 @@
         "绳索臂屈伸",
         "哑铃轮换弯举"
       ],
-      "days": 30,
+      "days": 29,
       "movements": [
         {
           "name": "钢线弯举",
@@ -1857,8 +1857,8 @@
           "lastDate": "2026-12-25",
           "stale": 10,
           "lastStale": 0,
-          "winDays": 14,
-          "winSets": 56,
+          "winDays": 13,
+          "winSets": 52,
           "winMax": 45,
           "winMaxR": 12,
           "mid": 3,
@@ -2037,8 +2037,8 @@
           "lastDate": "2026-12-14",
           "stale": 3,
           "lastStale": 0,
-          "winDays": 8,
-          "winSets": 29,
+          "winDays": 7,
+          "winSets": 26,
           "winMax": 15,
           "winMaxR": 12,
           "mid": 0,
@@ -2146,7 +2146,7 @@
           "part": "手臂"
         }
       ],
-      "insight": "近 3 个月练了 7 个动作、30 天。重点动作中历史最大做组重量最高的是 <b>绳索臂屈伸</b>（55kg×12，2026-02-05）；停滞最久的是 <b>哑铃轮换弯举</b>（17 个月）。",
+      "insight": "近 3 个月练了 7 个动作、29 天。重点动作中历史最大做组重量最高的是 <b>绳索臂屈伸</b>（55kg×12，2026-02-05）；停滞最久的是 <b>哑铃轮换弯举</b>（17 个月）。",
       "advice": [
         "<b>哑铃轮换弯举</b> 已 17 个月没破最高重量，先用 3 周强度块（3–5 次、12kg 上加 2.5–5kg）。",
         "近 3 个月重点动作实际最高：绳索臂屈伸 45kg×12、钢线弯举 40kg×12、锤式弯举 15kg×12、哑铃轮换弯举 12kg×12。"
@@ -2277,20 +2277,20 @@
     {
       "name": "哑铃保加利亚蹲",
       "group": "深蹲/蹲类",
-      "days": 66,
-      "sets": 265,
-      "ton": 40.6,
+      "days": 67,
+      "sets": 268,
+      "ton": 41.0,
       "maxW": 22,
       "maxR": 5,
       "bestDate": "2025-07-23",
-      "lastDate": "2026-12-23",
+      "lastDate": "2026-12-28",
       "stale": 17,
       "lastStale": 0,
       "winDays": 15,
-      "winSets": 59,
-      "winMax": 15,
+      "winSets": 58,
+      "winMax": 12,
       "winMaxR": 12,
-      "mid": 2,
+      "mid": 1,
       "rest": 120,
       "raw": [
         null,
@@ -2397,17 +2397,17 @@
     {
       "name": "坐姿腿屈伸",
       "group": "股四/腘绳/小腿",
-      "days": 68,
-      "sets": 260,
-      "ton": 136.6,
+      "days": 69,
+      "sets": 263,
+      "ton": 138.6,
       "maxW": 60,
       "maxR": 12,
       "bestDate": "2025-08-06",
-      "lastDate": "2026-12-23",
+      "lastDate": "2026-12-28",
       "stale": 16,
       "lastStale": 0,
       "winDays": 15,
-      "winSets": 51,
+      "winSets": 50,
       "winMax": 55,
       "winMaxR": 12,
       "mid": 0,
@@ -2646,8 +2646,8 @@
       "lastDate": "2026-12-25",
       "stale": 11,
       "lastStale": 0,
-      "winDays": 15,
-      "winSets": 76,
+      "winDays": 14,
+      "winSets": 70,
       "winMax": 25,
       "winMaxR": 12,
       "mid": 0,
@@ -2706,8 +2706,8 @@
       "lastDate": "2026-12-25",
       "stale": 10,
       "lastStale": 0,
-      "winDays": 14,
-      "winSets": 56,
+      "winDays": 13,
+      "winSets": 52,
       "winMax": 45,
       "winMaxR": 12,
       "mid": 3,
@@ -2826,8 +2826,8 @@
       "lastDate": "2026-12-25",
       "stale": 9,
       "lastStale": 0,
-      "winDays": 15,
-      "winSets": 60,
+      "winDays": 14,
+      "winSets": 56,
       "winMax": 30,
       "winMaxR": 12,
       "mid": 0,
@@ -3297,13 +3297,13 @@
     {
       "name": "史密斯机提踵",
       "group": "股四/腘绳/小腿",
-      "days": 25,
-      "sets": 78,
-      "ton": 28.8,
+      "days": 26,
+      "sets": 81,
+      "ton": 30.1,
       "maxW": 30,
       "maxR": 15,
       "bestDate": "2026-09-16",
-      "lastDate": "2026-12-23",
+      "lastDate": "2026-12-28",
       "stale": 3,
       "lastStale": 0,
       "winDays": 14,
@@ -3426,8 +3426,8 @@
       "lastDate": "2026-12-14",
       "stale": 3,
       "lastStale": 0,
-      "winDays": 8,
-      "winSets": 29,
+      "winDays": 7,
+      "winSets": 26,
       "winMax": 15,
       "winMaxR": 12,
       "mid": 0,
@@ -3477,17 +3477,17 @@
     {
       "name": "单边腿弯举（器械）",
       "group": "股四/腘绳/小腿",
-      "days": 32,
-      "sets": 114,
-      "ton": 21.1,
+      "days": 33,
+      "sets": 117,
+      "ton": 21.8,
       "maxW": 20,
       "maxR": 12,
       "bestDate": "2026-10-24",
-      "lastDate": "2026-12-23",
+      "lastDate": "2026-12-28",
       "stale": 2,
       "lastStale": 0,
       "winDays": 15,
-      "winSets": 50,
+      "winSets": 49,
       "winMax": 20,
       "winMaxR": 12,
       "mid": 0,
@@ -3606,8 +3606,8 @@
       "lastDate": "2026-12-25",
       "stale": 0,
       "lastStale": 0,
-      "winDays": 15,
-      "winSets": 88,
+      "winDays": 14,
+      "winSets": 83,
       "winMax": 85,
       "winMaxR": 3,
       "mid": 53,
@@ -3897,17 +3897,17 @@
     {
       "name": "哑铃硬拉",
       "group": "髋铰链",
-      "days": 32,
-      "sets": 125,
-      "ton": 34.6,
+      "days": 33,
+      "sets": 128,
+      "ton": 35.6,
       "maxW": 30,
       "maxR": 10,
       "bestDate": "2026-12-23",
-      "lastDate": "2026-12-23",
+      "lastDate": "2026-12-28",
       "stale": 0,
       "lastStale": 0,
       "winDays": 15,
-      "winSets": 59,
+      "winSets": 58,
       "winMax": 30,
       "winMaxR": 10,
       "mid": 0,
@@ -3957,20 +3957,20 @@
     {
       "name": "杠铃深蹲",
       "group": "深蹲/蹲类",
-      "days": 18,
-      "sets": 84,
-      "ton": 48.5,
+      "days": 19,
+      "sets": 92,
+      "ton": 51.4,
       "maxW": 130,
       "maxR": 2,
       "bestDate": "2026-12-12",
-      "lastDate": "2026-12-12",
+      "lastDate": "2026-12-28",
       "stale": 0,
       "lastStale": 0,
-      "winDays": 5,
-      "winSets": 29,
+      "winDays": 6,
+      "winSets": 37,
       "winMax": 130,
       "winMaxR": 2,
-      "mid": 93,
+      "mid": 87,
       "rest": 90,
       "raw": [
         null,
@@ -4011,7 +4011,7 @@
         90.0,
         130.0
       ],
-      "colorIdx": 6,
+      "colorIdx": 5,
       "part": "下肢"
     },
     {
@@ -4026,8 +4026,8 @@
       "lastDate": "2026-12-23",
       "stale": 0,
       "lastStale": 0,
-      "winDays": 6,
-      "winSets": 24,
+      "winDays": 5,
+      "winSets": 20,
       "winMax": 95,
       "winMaxR": 10,
       "mid": 2,
@@ -4071,7 +4071,7 @@
         70.0,
         95.0
       ],
-      "colorIdx": 5,
+      "colorIdx": 6,
       "part": "下肢"
     }
   ],
@@ -4111,8 +4111,8 @@
       "锤式弯举",
       "EZ杆二头弯举",
       "哑铃推肩",
-      "绳索侧平举（单边）",
-      "坐姿腿屈伸"
+      "坐姿腿屈伸",
+      "绳索侧平举（单边）"
     ],
     "cells": [
       [
@@ -4858,127 +4858,127 @@
       [
         0,
         10,
-        67
-      ],
-      [
-        1,
-        10,
-        67
-      ],
-      [
-        2,
-        10,
-        67
-      ],
-      [
-        3,
-        10,
-        67
-      ],
-      [
-        4,
-        10,
-        67
-      ],
-      [
-        5,
-        10,
-        67
-      ],
-      [
-        6,
-        10,
-        67
-      ],
-      [
-        7,
-        10,
-        67
-      ],
-      [
-        8,
-        10,
-        67
-      ],
-      [
-        9,
-        10,
-        67
-      ],
-      [
-        13,
-        10,
-        100
-      ],
-      [
-        14,
-        10,
-        67
-      ],
-      [
-        15,
-        10,
-        67
-      ],
-      [
-        16,
-        10,
-        67
-      ],
-      [
-        17,
-        10,
-        100
-      ],
-      [
-        0,
-        11,
         96
       ],
       [
         1,
-        11,
+        10,
         100
       ],
       [
         2,
-        11,
+        10,
         83
       ],
       [
         11,
-        11,
+        10,
         75
       ],
       [
         12,
-        11,
+        10,
         83
       ],
       [
         13,
-        11,
+        10,
         83
       ],
       [
         14,
-        11,
+        10,
         83
       ],
       [
         15,
-        11,
+        10,
         83
       ],
       [
         16,
-        11,
+        10,
         83
       ],
       [
         17,
-        11,
+        10,
         92
+      ],
+      [
+        0,
+        11,
+        67
+      ],
+      [
+        1,
+        11,
+        67
+      ],
+      [
+        2,
+        11,
+        67
+      ],
+      [
+        3,
+        11,
+        67
+      ],
+      [
+        4,
+        11,
+        67
+      ],
+      [
+        5,
+        11,
+        67
+      ],
+      [
+        6,
+        11,
+        67
+      ],
+      [
+        7,
+        11,
+        67
+      ],
+      [
+        8,
+        11,
+        67
+      ],
+      [
+        9,
+        11,
+        67
+      ],
+      [
+        13,
+        11,
+        100
+      ],
+      [
+        14,
+        11,
+        67
+      ],
+      [
+        15,
+        11,
+        67
+      ],
+      [
+        16,
+        11,
+        67
+      ],
+      [
+        17,
+        11,
+        100
       ]
     ]
   },
